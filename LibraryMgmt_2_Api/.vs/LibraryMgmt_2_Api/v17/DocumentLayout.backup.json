@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\seatassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\seatassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\iseatassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\iseatassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\controllers\\seatassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\controllers\\seatassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\createstudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\createstudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\studentseatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\studentseatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\repositories\\ilibraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\repositories\\ilibraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\updatestudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\updatestudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\updatestudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\updatestudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\librarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\librarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\getallstudentsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\getallstudentsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\deletestudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\deletestudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\deletepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\deletepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\createstudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\createstudentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\dtos\\addpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\dtos\\addpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\model\\studentmst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\model\\studentmst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Data\\DapperContext.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Data\\DapperContext.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Data\\DapperContext.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Data\\DapperContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:42:13.433Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteStudentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\DeleteStudentResponse.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\DeleteStudentResponse.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\DeleteStudentResponse.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\DeleteStudentResponse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T11:07:15.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\PaymentDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\PaymentDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\PaymentDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:21:47.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T05:20:20.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SeatAssignmentController.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\SeatAssignmentController.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Controllers\\SeatAssignmentController.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\SeatAssignmentController.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Controllers\\SeatAssignmentController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:46:48.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SeatAssignmentService.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\SeatAssignmentService.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\SeatAssignmentService.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\SeatAssignmentService.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\SeatAssignmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:44:08.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISeatAssignmentService.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\ISeatAssignmentService.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\ISeatAssignmentService.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\ISeatAssignmentService.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\ISeatAssignmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:43:10.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentSeatDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\StudentSeatDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\StudentSeatDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\StudentSeatDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\StudentSeatDto.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:40:49.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeletePaymentDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\DeletePaymentDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\DeletePaymentDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\DeletePaymentDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\DeletePaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:58:46.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\PaymentResponseDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\PaymentResponseDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\PaymentResponseDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\PaymentResponseDto.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvzQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:34:28.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddPaymentDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\AddPaymentDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\AddPaymentDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\AddPaymentDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\AddPaymentDto.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAA0wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:36:24.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LibraryController.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\LibraryController.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Controllers\\LibraryController.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\LibraryController.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Controllers\\LibraryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:02:11.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\LibraryRepository.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\LibraryRepository.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\LibraryRepository.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\LibraryRepository.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowDkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:56:50.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ILibraryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\ILibraryRepository.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\ILibraryRepository.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\ILibraryRepository.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\ILibraryRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:55:45.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LibraryDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\LibraryDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\LibraryDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\LibraryDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\LibraryDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA9wA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:53:09.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateStudentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\UpdateStudentResponse.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\UpdateStudentResponse.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\UpdateStudentResponse.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\UpdateStudentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:30:23.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateStudentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\UpdateStudentRequest.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\UpdateStudentRequest.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\UpdateStudentRequest.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\UpdateStudentRequest.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:29:36.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetAllStudentsResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\GetAllStudentsResponse.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\GetAllStudentsResponse.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\GetAllStudentsResponse.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\GetAllStudentsResponse.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:18:19.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\StudentDto.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\StudentDto.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\StudentDto.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwEwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:17:40.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentMst.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Model\\StudentMst.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Model\\StudentMst.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Model\\StudentMst.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Model\\StudentMst.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:21:54.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAgwJkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:28:17.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateStudentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\CreateStudentResponse.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\CreateStudentResponse.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\CreateStudentResponse.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\CreateStudentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:14:53.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateStudentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\CreateStudentRequest.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Dtos\\CreateStudentRequest.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Dtos\\CreateStudentRequest.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Dtos\\CreateStudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:14:38.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Program.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Program.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:45:03.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAvwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:44:09.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Repositories\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Repositories\\IStudentRepository.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Repositories\\IStudentRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:43:10.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\appsettings.json",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T07:37:29.98Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

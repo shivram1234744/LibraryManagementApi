@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|c:\\users\\ay694\\onedrive\\desktop\\librarymgmtapi\\librarymgmt_2_api\\librarymgmt_2_api\\librarymgmt_2_api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6936C839-6773-40F2-A2F7-A0D70D0A0C9F}|LibraryMgmt_2_Api\\LibraryMgmt_2_Api.csproj|solutionrelative:librarymgmt_2_api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\ay694\\OneDrive\\Desktop\\LibraryMgmtApi\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "LibraryMgmt_2_Api\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwGMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:28:17.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
